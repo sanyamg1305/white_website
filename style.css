@@ -289,11 +289,20 @@ h1.hero-h {
   box-shadow: 0 15px 30px rgba(0,0,0,0.03);
 }
 .prob-icon{
-  width:40px;height:40px;border-radius:10px;
-  background:rgba(255,201,71,0.08);border:1px solid rgba(255,201,71,0.15);
+  width:50px;height:50px;border-radius:12px;
+  background:rgba(255,201,71,0.05);
   display:flex;align-items:center;justify-content:center;
-  font-size:1.1rem;margin-bottom:20px;
+  margin-bottom:20px;font-size:1.4rem;
+  overflow: hidden;
 }
+.prob-icon img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+.float-s { animation: float 4s ease-in-out infinite; }
+.float-m { animation: float 5s ease-in-out infinite; }
+.float-l { animation: float 6s ease-in-out infinite; }
 .prob-card h3{font-size:1rem;margin-bottom:8px}
 .prob-card p{font-size:0.875rem}
 
