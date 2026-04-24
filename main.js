@@ -44,7 +44,7 @@ function animateCounter(el) {
     }
     requestAnimationFrame(update);
 }
-document.querySelectorAll('.trust-num, .ps-num, .nc-val, .as-val, .cs-val, .pc-badge, .lead-score').forEach(el => {
+document.querySelectorAll('.trust-num, .ps-num, .nc-val, .stat-val, .as-val, .cs-val, .pc-badge, .lead-score').forEach(el => {
     // Only animate if it contains at least one digit
     if (/\d/.test(el.innerText)) {
         el.setAttribute('data-target', el.innerText);
