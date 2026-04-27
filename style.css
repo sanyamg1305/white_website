@@ -517,23 +517,43 @@ h1.hero-h {
   color: var(--gray-6);
   max-width: 600px;
 }
+.about-visual {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+.founder-image-wrap {
+  position: relative;
+  width: 100%;
+  max-width: 480px;
+  margin-bottom: -60px;
+  z-index: 1;
+}
+.founder-img {
+  width: 100%;
+  height: auto;
+  display: block;
+  filter: drop-shadow(0 20px 40px rgba(0,0,0,0.1));
+}
 .about-quote-card {
   perspective: 1000px;
   position: relative;
+  z-index: 2;
 }
 .quote-inner {
   background: var(--gray-1);
   border-radius: 24px;
   border: 1px solid rgba(0,0,0,0.05);
   padding: 50px;
-  transform: rotateY(-10deg) rotateX(5deg);
+  transform: rotateY(-8deg) rotateX(4deg);
   box-shadow: 
     -20px 40px 80px rgba(0,0,0,0.05),
     0 0 40px rgba(255,201,71,0.05);
   transition: transform 0.6s var(--ease);
 }
 .quote-inner:hover {
-  transform: rotateY(-5deg) rotateX(2deg) translateY(-5px);
+  transform: rotateY(-3deg) rotateX(2deg) translateY(-5px);
 }
 .quote-icon {
   font-size: 5rem;
@@ -718,6 +738,7 @@ footer{
   .proof-grid{grid-template-columns:1fr}
   .testi-grid{grid-template-columns:1fr}
   .about-layout{grid-template-columns:1fr;gap:60px}
+  .founder-image-wrap { margin: 0 auto -40px; max-width: 360px; }
   .quote-inner { transform: none !important; padding: 32px; }
   .quote-text { font-size: 1.4rem; }
   .stat-val { font-size: 2.8rem; }
